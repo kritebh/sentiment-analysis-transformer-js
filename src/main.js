@@ -99,3 +99,19 @@ function displayResult(result) {
   // Show result container
   resultContainer.classList.remove("hidden");
 }
+
+/* Code to test generative model*/
+//main thread blocking code
+
+// async function textGenerate(textInput) {
+//   const pipe = await pipeline(
+//     "text-generation",
+//     "Xenova/TinyLlama-1.1B-Chat-v1.0"
+//   );
+//   const out = await pipe(textInput, {
+//     max_length: 50,
+//     num_return_sequences: 1,
+//   });
+//   console.log(out?.[0]?.generated_text);
+// }
+// textGenerate("Hello, I'm a software developer,");
