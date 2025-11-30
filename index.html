@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentiment Analysis Using Transformer.js</title>
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">✨ Sentiment Analysis</h1>
+      <p class="subtitle">Analyze the emotional tone of your text using AI</p>
+    </header>
+
+    <main class="main-content">
+      <div class="input-section">
+        <label for="textInput" class="input-label">Enter your text</label>
+        <textarea type="text" name="textInput" id="textInput" class="text-input"
+          placeholder="Type or paste your text here..." rows="4"></textarea>
+        <button type="submit" id="submit" class="analyze-btn">
+          <span class="btn-text">Analyze Sentiment</span>
+          <span class="btn-icon">→</span>
+        </button>
+      </div>
+
+      <div id="result" class="result-container hidden">
+        <div class="result-card">
+          <div class="sentiment-icon" id="sentimentIcon"></div>
+          <div class="sentiment-label" id="sentimentLabel"></div>
+          <div class="confidence-container">
+            <div class="confidence-label">Confidence</div>
+            <div class="confidence-bar">
+              <div class="confidence-fill" id="confidenceFill"></div>
+            </div>
+            <div class="confidence-score" id="confidenceScore"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyzing sentiment...</p>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
